@@ -18,6 +18,11 @@ public class Main {
 //        var calculator = new TaxCalculator2025(100000);
 //        var report = new TaxReport(calculator);
 
+//        public static void show(UIControl control){
+//            System.out.println(control);
+//        }
+
+//       1. order placing program uncomment to operate
 //        String description = Console.insertText("What is your order?");
 //        double price = Console.insertNumber("Whats the price?");
 //        int quantity =  Console.insertNumber("How many would want?");
@@ -29,7 +34,7 @@ public class Main {
 //        feedback.showDescription();
 //        feedback.printCharges();
 
-
+//       2. weight converting program uncomment to operate
 //        int weight = Console.insertNumber("Enter Weight");
 //        int choice =  Console.insertNumber("Choose your Conversion 1 or 2");
 //
@@ -37,7 +42,7 @@ public class Main {
 //        conversion.poundsToKilos();
 //        conversion.Select();
 
-
+//       3. number guessing game program uncomment to operate
         int min = Console.insertNumber("Enter initial number");
         int max = Console.insertNumber("Enter final number");
 
@@ -48,7 +53,5 @@ public class Main {
 
     }
 
-//    public static void show(UIControl control){
-//        System.out.println(control);
-//    }
+
 }

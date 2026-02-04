@@ -8,7 +8,6 @@ public class Generate {
     private int attempts;
     private int guessNumb;
     private int number;
-    private int rando;
 
     public Generate( int min, int max) {
         this.min = min;
@@ -22,10 +21,7 @@ public class Generate {
 
     public void guess(){
      do {
-          rando =guessNumb;
-//         System.out.println(number);
          attempts++;
-
          if(guessNumb<number){
              System.out.println("you on the low side, TRY AGAIN!!!");
          } else if (guessNumb>number) {
