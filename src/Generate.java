@@ -21,6 +21,7 @@ public class Generate {
 
     public void guess(){
      do {
+         setGuessNumb(guessNumb);
          attempts++;
          if(guessNumb<number){
              System.out.println("you on the low side, TRY AGAIN!!!");
@@ -55,12 +56,9 @@ public class Generate {
     }
 
     public int getGuessNumb() {
-        setGuessNumb(guessNumb);
         return guessNumb;
     }
-//    public int getAttempts() {
-//        return attempts;
-//    }
+
 
 
 }

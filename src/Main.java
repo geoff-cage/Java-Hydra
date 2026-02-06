@@ -48,7 +48,6 @@ public class Main {
 
         var check = new Generate(min,max);
         check.checkNumb();
-        check.getGuessNumb();
         check.guess();
 
     }
